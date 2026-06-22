@@ -1,5 +1,9 @@
 # Inter-Technology Effects in Intelligent Transportation Systems
 
+## Contribution
+
+This paper develops a way to measure interactions among intelligent transportation system technologies rather than evaluating each intervention in isolation. Microscopic simulation of freeway service patrols, changeable message signs, and ramp metering shows that their benefits are subadditive in the tested network, an important result for designing and economically appraising technology portfolios.
+
 This package stages the local data and model-output files found for:
 
 Seshasai Kanchi, David M. Levinson, and David Gillen. (2002). "Inter-Technology Effects in Intelligent Transportation Systems." Transportation Research Record 1800:1-5. https://doi.org/10.3141/1800-01
